@@ -1,12 +1,12 @@
 cask "openatrading" do
-  version "0.27.1"
+  version "0.28.0"
 
   if Hardware::CPU.intel?
     url "https://github.com/oouxx/homebrew-openatrading/releases/download/v#{version}/openatrading_#{version}_x64.dmg"
-    sha256 "619a6c4f979278b9f538d128b01db3abc913090556de543436bc09fd4c4d17f3"
+    sha256 "5bba4b9f9e195ed59cfd9e54649338196d096f1fa5cd1b49af8156e694024048"
   else
     url "https://github.com/oouxx/homebrew-openatrading/releases/download/v#{version}/openatrading_#{version}_aarch64.dmg"
-    sha256 "f7e0ef1fcc1f4e47eca6a9850fedf9be01afdd2dccb7b0a14680cea03c66ad9c"
+    sha256 "bbfedde68fe925fe147a491d521972119231392a9868c87fd696feea8bde25f7"
   end
 
   name "OpenATrading"
