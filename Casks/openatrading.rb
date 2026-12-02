@@ -1,13 +1,9 @@
 cask "openatrading" do
-  version "0.28.0"
+  version "0.29.1"
 
-  if Hardware::CPU.intel?
-    url "https://github.com/oouxx/homebrew-openatrading/releases/download/v#{version}/openatrading_#{version}_x64.dmg"
-    sha256 "5bba4b9f9e195ed59cfd9e54649338196d096f1fa5cd1b49af8156e694024048"
-  else
-    url "https://github.com/oouxx/homebrew-openatrading/releases/download/v#{version}/openatrading_#{version}_aarch64.dmg"
-    sha256 "bbfedde68fe925fe147a491d521972119231392a9868c87fd696feea8bde25f7"
-  end
+  depends_on arch: :arm64
+  url "https://github.com/oouxx/homebrew-openatrading/releases/download/v#{version}/openatrading_#{version}_aarch64.dmg"
+  sha256 "ed7ed89d749c55fc5615d2bd8cb68271a81b799a314c29b96da69edc397efe4c"
 
   name "OpenATrading"
   desc "AI-native A股短线交易决策工作台"
