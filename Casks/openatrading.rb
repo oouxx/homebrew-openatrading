@@ -1,9 +1,9 @@
 cask "openatrading" do
-  version "0.29.2"
+  version "0.30.1"
 
   depends_on arch: :arm64
-  url "https://github.com/oouxx/homebrew-openatrading/releases/download/v#{version}/openatrading_#{version}_aarch64.dmg"
-  sha256 "7845ad531d351db98fcef436d690035bff2fa50795cf264858c66466124129b4"
+  url "https://github.com/oouxx/homebrew-openatrading/releases/download/v#{version}/openatrading-darwin-aarch64.dmg"
+  sha256 "5fcc6a757b125a1cb71b120c868ee31090b9236c74cb8d48cc064b2ee6fbce46"
 
   name "OpenATrading"
   desc "AI-native A股短线交易决策工作台"
